@@ -139,7 +139,7 @@ a{
 }
 .purpose_row-content{
     height: 600px;
-    width: 576px;
+    /* width: 576px; */
     padding: 30px;
     display: flex;
     flex-direction: column;
@@ -154,16 +154,18 @@ a{
     font-size: 14px;
 }
 .purpose_row-col1{
-    background: url(../img/IMAGE\ \(2\).jpg);
+    background: url(../img/IMAGE\ \(2\).jpg) no-repeat center/cover;
 }
 .purpose_row-col2{
-    background: url(../img/IMAGE\ \(3\).jpg);
+    background: url(../img/IMAGE\ \(3\).jpg) no-repeat center/cover;
+    margin-left: 16px;
 }
 .purpose_row-col3{
-    background: url(../img/IMAGE\ \(4\).jpg);
+    background: url(../img/IMAGE\ \(4\).jpg) no-repeat center/cover;
 }
 .purpose_row-col4{
-    background: url(../img/IMAGE\ \(5\).jpg);
+    background: url(../img/IMAGE\ \(5\).jpg) no-repeat center/cover;
+    margin-left: 16px;
 }
 .purpose_row-btn{
     height: 42px;

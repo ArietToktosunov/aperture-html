@@ -1,0 +1,136 @@
+@media (max-width: 768px) {
+    .container{
+        max-width: 740px;
+    }
+    .hero_content-manyicons{
+        margin-left: 0;
+    }
+    .clients-icons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .clients-icons svg:not(:first-child){
+        margin: 0 0 0 15px !important;
+    }
+    .footer-top-nav-right{
+        margin-right: 5px;
+    }
+    .footer-top-logo{
+        padding: 0 30px 0 15px;
+    }
+    .footer-mid{
+        justify-content: space-around;
+    }
+    .footer-end{
+        justify-content: space-around;
+    }
+    /* HEADER BURGER MENU */
+    .header-nav-burgermenu{
+        color: White;
+        font-size: 30px;
+        display: block;
+        z-index: 1001;
+        position: fixed;
+        right: 2%;
+        top: 2%;
+    }
+    .header-nav{
+        position: fixed;
+        background: #222;
+        right: 0;
+        top: 0;
+        display: none;
+        z-index: 1000;
+    }
+    .header-nav.active{
+        display: flex;
+        flex-direction: column;
+        width: 40%;
+        justify-content: space-around;
+        background: #222;
+        height: 100vh;
+        text-transform: uppercase;
+        padding-top: 60px;
+    }
+}
+@media(max-width: 480px){
+    .hero-pretitle{
+        font-size: 15px;
+    }
+    .hero-title{
+        font-size: 20px;
+    }
+    .hero-paragraph{
+        font-size: 10px;
+        width: 70%;
+    }
+    .purpose-title{
+        font-size: 20px;
+    }
+    .purpose-undertitle{
+        font-size: 15px;
+    }
+    .col-2{
+        width: 90%;
+    }
+    .purpose_row-content{
+        height: 300px;
+        margin: 0;
+    }
+    .row{
+        justify-content: center;
+    }
+    .tools-right{
+        padding: 10px;
+    }
+    .tools-right-title{
+        font-size: 20px;
+    }
+    .tools-right-par{
+        font-size: 10px;
+    }
+    .tools-left{
+        padding: 10px;
+    }
+    .clients-header{
+        font-size: 25px;
+    }
+    .clients-underheader{
+        font-size: 20px;
+    }
+    .clients-icons svg:nth-child(4){
+        margin-top: 20px !important;
+    }
+    .clients-icons svg:nth-child(5){
+        margin-top: 20px !important;
+    }
+    .help-header{
+        font-size: 20px;
+    }
+    .help-underheader{
+        font-size: 15px;
+    }
+    .footer-top-logo{
+        padding-right: 10px;
+    }
+    .footer-top-nav{
+        padding: 0 35px;
+        justify-content: center;
+    }
+    .footer-top-nav-right{
+        margin-left: 50px;
+    }
+    .footer-mid{
+        flex-direction: column;
+        padding: 15px;
+    }
+    .footer-mid-input{
+        width: 400px;
+        margin: 20px 0;
+    }
+    .footer-end-text{
+        font-size: 10px;
+    }
+}
